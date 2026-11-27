@@ -7,9 +7,9 @@ def styling(ws, cell_range, border_style="thin"):
 	side = Side(style=border_style, color="000000")
 	rows = list(ws[cell_range])
 ws.merge_cells('A1:G1')
-Title = [Kết quả khảo sát thời gian sử dụng thiết bị số mỗi ngày của học sinh khối 8]
+Title = ['Kết quả khảo sát thời gian sử dụng thiết bị số mỗi ngày của học sinh khối 8']
 ws.append(Title)
-Note =  [Ghi chú: Không tính giờ học ở trường]
+Note =  ['Ghi chú: Không tính giờ học ở trường']
 ws.append(Note)
 Data = [["TT", "Lớp", "Không sử dụng", "Dưới 1 giờ", "1-2 giờ", "3-2 giờ", "Từ 5 giờ trở lên"], 
         ["1", "8A1", "8", "12", "15", "7", "1"],
